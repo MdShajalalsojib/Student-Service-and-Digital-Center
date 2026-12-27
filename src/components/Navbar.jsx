@@ -41,7 +41,7 @@ function Navbar({ cartCount, search, onSearchChange }) {
         </div>
       </div>
 
-      <header className="site-nav">
+      <header className="site-nav bg-amber-100">
         <Link to="/" className="nav-brand">
           <Seal small />
           <span>Student Service &amp;<br />Digital Center</span>
